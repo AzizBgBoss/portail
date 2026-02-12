@@ -1,0 +1,17 @@
+/build/
+/junk/
+/extras/*.bin
+/extras/*.idx
+/extras/*.toml
+/extras/*.exe
+/nitro/*.bin
+/include/*.h
+/*.nds
+/*.gba
+*.o
+*.elf
+*.sav
+*.bak
+.DS_Store
+*.swp
+*.swo
